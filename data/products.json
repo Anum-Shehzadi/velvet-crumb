@@ -1,0 +1,1631 @@
+[
+  {
+    "id": "cake-01",
+    "name": "Chocolate Fudge Cake",
+    "category": "cakes",
+    "price": 1200,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/chocolate fudge cake.webp",
+    "popular": true
+  },
+  {
+    "id": "cake-02",
+    "name": "Red Velvet Cake",
+    "category": "cakes",
+    "price": 1310,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/red velvet cake.webp",
+    "popular": true
+  },
+  {
+    "id": "cake-03",
+    "name": "Blueberry Cheesecake",
+    "category": "cakes",
+    "price": 2740,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/blueberry cheese cake.webp",
+    "popular": false
+  },
+  {
+    "id": "cake-04",
+    "name": "Lotus Biscoff Cake",
+    "category": "cakes",
+    "price": 1530,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/lotus biscoff cake.webp",
+    "popular": true
+  },
+  {
+    "id": "cake-05",
+    "name": "Black Forest Cake",
+    "category": "cakes",
+    "price": 1640,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/black forest cake.webp",
+    "popular": false
+  },
+  {
+    "id": "cake-06",
+    "name": "Coconut Cream Cake",
+    "category": "cakes",
+    "price": 3620,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/coconut cream cake.webp",
+    "popular": false
+  },
+  {
+    "id": "cake-07",
+    "name": "Salted Caramel Cake",
+    "category": "cakes",
+    "price": 1860,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/salted caramel cake.webp",
+    "popular": true
+  },
+  {
+    "id": "cake-08",
+    "name": "Chocolate Truffle Cake",
+    "category": "cakes",
+    "price": 1970,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/chocolate truffle cake.webp",
+    "popular": false
+  },
+  {
+    "id": "cake-09",
+    "name": "Coffee Mocha Cake",
+    "category": "cakes",
+    "price": 2080,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/coffee mocha cake.webp",
+    "popular": false
+  },
+  {
+    "id": "cake-10",
+    "name": "Pistachio Cake",
+    "category": "cakes",
+    "price": 2190,
+    "description": "Layers of premium flavour, finished with elegant details.",
+    "image": "assets/images/products img/cakes/pistachio cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-01",
+    "name": "Floral Signature Cake",
+    "category": "custom-cakes",
+    "price": 4500,
+    "description": "Freshly prepared custom cakes made with carefully selected ingredients.",
+    "image": "assets/images/products img/custom cakes/floral signature cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-02",
+    "name": "Photo Memory Cake",
+    "category": "custom-cakes",
+    "price": 4650,
+    "description": "Freshly prepared custom cakes made with carefully selected ingredients.",
+    "image": "assets/images/products img/custom cakes/photo memory cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-03",
+    "name": "Rose Garden Custom Cake",
+    "category": "custom-cakes",
+    "price": 4625,
+    "description": "A delightful rose garden custom cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/rose garden custom cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-04",
+    "name": "Golden Anniversary Cake",
+    "category": "custom-cakes",
+    "price": 4900,
+    "description": "A delightful golden anniversary cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/golden anniversary cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-05",
+    "name": "Pastel Birthday Cake",
+    "category": "custom-cakes",
+    "price": 4875,
+    "description": "A delightful pastel birthday cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/pastel birthday cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-06",
+    "name": "Elegant Pearl Cake",
+    "category": "custom-cakes",
+    "price": 5150,
+    "description": "A delightful elegant pearl cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/elegant pearl cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-07",
+    "name": "Floral Buttercream Cake",
+    "category": "custom-cakes",
+    "price": 5125,
+    "description": "A delightful floral buttercream cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/floral buttercream cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-08",
+    "name": "Minimalist Celebration Cake",
+    "category": "custom-cakes",
+    "price": 5400,
+    "description": "A delightful minimalist celebration cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/minimalist celebration cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-09",
+    "name": "Princess Theme Cake",
+    "category": "custom-cakes",
+    "price": 5375,
+    "description": "A delightful princess theme cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/princess theme cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-10",
+    "name": "Graduation Custom Cake",
+    "category": "custom-cakes",
+    "price": 5650,
+    "description": "A delightful graduation custom cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/graduation custom cake.webp",
+    "popular": false
+  },
+  {
+    "id": "custom-cakes-11",
+    "name": "Baby Shower Cake",
+    "category": "custom-cakes",
+    "price": 5625,
+    "description": "A delightful baby shower cake prepared with care for every special moment.",
+    "image": "assets/images/products img/custom cakes/baby shower cake.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-01",
+    "name": "Classic Pistachio Baklava",
+    "category": "baklava",
+    "price": 950,
+    "description": "Freshly prepared three milk made with carefully selected ingredients.",
+    "image": "assets/images/products img/baklava/classic pistachio baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-02",
+    "name": "Golden Walnut Baklava",
+    "category": "baklava",
+    "price": 1100,
+    "description": "Freshly prepared three milk made with carefully selected ingredients.",
+    "image": "assets/images/products img/baklava/golden walnut baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-03",
+    "name": "Pistachio Layer Baklava",
+    "category": "baklava",
+    "price": 1075,
+    "description": "A delightful pistachio layer baklava prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/classic pistachio baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-04",
+    "name": "Walnut Diamond Baklava",
+    "category": "baklava",
+    "price": 1350,
+    "description": "A delightful walnut diamond baklava prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/golden walnut baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-05",
+    "name": "Chocolate Drizzle Baklava",
+    "category": "baklava",
+    "price": 1325,
+    "description": "A delightful chocolate drizzle baklava prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/classic pistachio baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-06",
+    "name": "Cashew Baklava Bites",
+    "category": "baklava",
+    "price": 1600,
+    "description": "A delightful cashew baklava bites prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/golden walnut baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-07",
+    "name": "Mixed Nut Baklava",
+    "category": "baklava",
+    "price": 1575,
+    "description": "A delightful mixed nut baklava prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/classic pistachio baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-08",
+    "name": "Honey Rose Baklava",
+    "category": "baklava",
+    "price": 1850,
+    "description": "A delightful honey rose baklava prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/golden walnut baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "baklava-09",
+    "name": "Pistachio Roll Baklava",
+    "category": "baklava",
+    "price": 1825,
+    "description": "A delightful pistachio roll baklava prepared with care for every special moment.",
+    "image": "assets/images/products img/baklava/classic pistachio baklava.webp",
+    "popular": false
+  },
+  {
+    "id": "bento-cakes-01",
+    "name": "Mini Chocolate Bento",
+    "category": "bento-cakes",
+    "price": 1800,
+    "description": "Freshly prepared bento cakes made with carefully selected ingredients.",
+    "image": "assets/images/products img/bento cakes/bento cake.webp",
+    "popular": false
+  },
+  {
+    "id": "bento-cakes-02",
+    "name": "Heart Bento Cake",
+    "category": "bento-cakes",
+    "price": 1950,
+    "description": "Freshly prepared bento cakes made with carefully selected ingredients.",
+    "image": "assets/images/products img/bento cakes/bento cake.webp",
+    "popular": false
+  },
+  {
+    "id": "bento-cakes-03",
+    "name": "Strawberry Bento Cake",
+    "category": "bento-cakes",
+    "price": 1925,
+    "description": "A delightful strawberry bento cake prepared with care for every special moment.",
+    "image": "assets/images/products img/bento cakes/bento cake.webp",
+    "popular": false
+  },
+  {
+    "id": "bento-cakes-04",
+    "name": "Vanilla Heart Bento",
+    "category": "bento-cakes",
+    "price": 2200,
+    "description": "A delightful vanilla heart bento prepared with care for every special moment.",
+    "image": "assets/images/products img/bento cakes/bento cake.webp",
+    "popular": false
+  },
+  {
+    "id": "bento-cakes-05",
+    "name": "Oreo Bento Cake",
+    "category": "bento-cakes",
+    "price": 2175,
+    "description": "A delightful oreo bento cake prepared with care for every special moment.",
+    "image": "assets/images/products img/bento cakes/bento cake.webp",
+    "popular": false
+  },
+  {
+    "id": "bento-cakes-06",
+    "name": "Caramel Mini Bento",
+    "category": "bento-cakes",
+    "price": 2450,
+    "description": "A delightful caramel mini bento prepared with care for every special moment.",
+    "image": "assets/images/products img/bento cakes/bento cake.webp",
+    "popular": false
+  },
+  {
+    "id": "brownies-01",
+    "name": "Fudgy Chocolate Brownie",
+    "category": "brownies",
+    "price": 450,
+    "description": "Freshly prepared brownies made with carefully selected ingredients.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": true
+  },
+  {
+    "id": "brownies-02",
+    "name": "Walnut Brownie Bites",
+    "category": "brownies",
+    "price": 600,
+    "description": "Freshly prepared brownies made with carefully selected ingredients.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": false
+  },
+  {
+    "id": "brownies-03",
+    "name": "Triple Chocolate Brownie",
+    "category": "brownies",
+    "price": 575,
+    "description": "A delightful triple chocolate brownie prepared with care for every special moment.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": false
+  },
+  {
+    "id": "brownies-04",
+    "name": "Salted Caramel Brownie",
+    "category": "brownies",
+    "price": 850,
+    "description": "A delightful salted caramel brownie prepared with care for every special moment.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": false
+  },
+  {
+    "id": "brownies-05",
+    "name": "Fudge Walnut Brownie",
+    "category": "brownies",
+    "price": 825,
+    "description": "A delightful fudge walnut brownie prepared with care for every special moment.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": false
+  },
+  {
+    "id": "brownies-06",
+    "name": "Oreo Cheesecake Brownie",
+    "category": "brownies",
+    "price": 1100,
+    "description": "A delightful oreo cheesecake brownie prepared with care for every special moment.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": false
+  },
+  {
+    "id": "brownies-07",
+    "name": "Blondie Brownie",
+    "category": "brownies",
+    "price": 1075,
+    "description": "A delightful blondie brownie prepared with care for every special moment.",
+    "image": "assets/images/products img/brownies/brownies.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-01",
+    "name": "Vanilla Buttercream Cupcake",
+    "category": "cupcakes",
+    "price": 280,
+    "description": "Freshly prepared cupcakes made with carefully selected ingredients.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": true
+  },
+  {
+    "id": "cupcakes-02",
+    "name": "Chocolate Fudge Cupcake",
+    "category": "cupcakes",
+    "price": 430,
+    "description": "Freshly prepared cupcakes made with carefully selected ingredients.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-03",
+    "name": "Red Velvet Cupcake",
+    "category": "cupcakes",
+    "price": 405,
+    "description": "A delightful red velvet cupcake prepared with care for every special moment.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-04",
+    "name": "Strawberry Swirl Cupcake",
+    "category": "cupcakes",
+    "price": 680,
+    "description": "A delightful strawberry swirl cupcake prepared with care for every special moment.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-05",
+    "name": "Lotus Biscoff Cupcake",
+    "category": "cupcakes",
+    "price": 655,
+    "description": "A delightful lotus biscoff cupcake prepared with care for every special moment.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-06",
+    "name": "Oreo Cream Cupcake",
+    "category": "cupcakes",
+    "price": 930,
+    "description": "A delightful oreo cream cupcake prepared with care for every special moment.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-07",
+    "name": "Vanilla Sprinkle Cupcake",
+    "category": "cupcakes",
+    "price": 905,
+    "description": "A delightful vanilla sprinkle cupcake prepared with care for every special moment.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "cupcakes-08",
+    "name": "Caramel Crunch Cupcake",
+    "category": "cupcakes",
+    "price": 1180,
+    "description": "A delightful caramel crunch cupcake prepared with care for every special moment.",
+    "image": "assets/images/products img/cupcakes/cupcakes.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-01",
+    "name": "Blueberry Muffin",
+    "category": "muffins",
+    "price": 300,
+    "description": "Freshly prepared muffins made with carefully selected ingredients.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-02",
+    "name": "Double Chocolate Muffin",
+    "category": "muffins",
+    "price": 450,
+    "description": "Freshly prepared muffins made with carefully selected ingredients.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-03",
+    "name": "Banana Walnut Muffin",
+    "category": "muffins",
+    "price": 425,
+    "description": "A delightful banana walnut muffin prepared with care for every special moment.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-04",
+    "name": "Double Choco Chip Muffin",
+    "category": "muffins",
+    "price": 700,
+    "description": "A delightful double choco chip muffin prepared with care for every special moment.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-05",
+    "name": "Lemon Poppy Seed Muffin",
+    "category": "muffins",
+    "price": 675,
+    "description": "A delightful lemon poppy seed muffin prepared with care for every special moment.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-06",
+    "name": "Apple Cinnamon Muffin",
+    "category": "muffins",
+    "price": 950,
+    "description": "A delightful apple cinnamon muffin prepared with care for every special moment.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "muffins-07",
+    "name": "Strawberry Muffin",
+    "category": "muffins",
+    "price": 925,
+    "description": "A delightful strawberry muffin prepared with care for every special moment.",
+    "image": "assets/images/products img/muffins/muffins.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-01",
+    "name": "Chocolate Éclair",
+    "category": "pastries",
+    "price": 350,
+    "description": "Freshly prepared pastries made with carefully selected ingredients.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-02",
+    "name": "Fresh Cream Pastry",
+    "category": "pastries",
+    "price": 500,
+    "description": "Freshly prepared pastries made with carefully selected ingredients.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-03",
+    "name": "Strawberry Fresh Cream Pastry",
+    "category": "pastries",
+    "price": 475,
+    "description": "A delightful strawberry fresh cream pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-04",
+    "name": "Chocolate Truffle Pastry",
+    "category": "pastries",
+    "price": 750,
+    "description": "A delightful chocolate truffle pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-05",
+    "name": "Coffee Éclair",
+    "category": "pastries",
+    "price": 725,
+    "description": "A delightful coffee éclair prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-06",
+    "name": "Pistachio Cream Pastry",
+    "category": "pastries",
+    "price": 1000,
+    "description": "A delightful pistachio cream pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-07",
+    "name": "Mille-Feuille Pastry",
+    "category": "pastries",
+    "price": 975,
+    "description": "A delightful mille-feuille pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-08",
+    "name": "Caramel Crunch Pastry",
+    "category": "pastries",
+    "price": 1250,
+    "description": "A delightful caramel crunch pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-09",
+    "name": "Black Forest Pastry",
+    "category": "pastries",
+    "price": 1225,
+    "description": "A delightful black forest pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "pastries-10",
+    "name": "Lotus Cream Pastry",
+    "category": "pastries",
+    "price": 1500,
+    "description": "A delightful lotus cream pastry prepared with care for every special moment.",
+    "image": "assets/images/products img/pastries/pastries.webp",
+    "popular": false
+  },
+  {
+    "id": "tarts-01",
+    "name": "Lemon Tart",
+    "category": "tarts",
+    "price": 550,
+    "description": "Freshly prepared tarts made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "tarts-02",
+    "name": "Chocolate Ganache Tart",
+    "category": "tarts",
+    "price": 700,
+    "description": "Freshly prepared tarts made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "tarts-03",
+    "name": "Mixed Berry Tart",
+    "category": "tarts",
+    "price": 675,
+    "description": "A delightful mixed berry tart prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "tarts-04",
+    "name": "Fresh Fruit Tart",
+    "category": "tarts",
+    "price": 950,
+    "description": "A delightful fresh fruit tart prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "tarts-05",
+    "name": "Pistachio Tart",
+    "category": "tarts",
+    "price": 925,
+    "description": "A delightful pistachio tart prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-01",
+    "name": "Choco Chip Cookies",
+    "category": "cookies",
+    "price": 650,
+    "description": "Freshly prepared cookies made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-02",
+    "name": "Double Chocolate Cookies",
+    "category": "cookies",
+    "price": 800,
+    "description": "Freshly prepared cookies made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-03",
+    "name": "Butter Shortbread Cookies",
+    "category": "cookies",
+    "price": 775,
+    "description": "A delightful butter shortbread cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-04",
+    "name": "Oatmeal Raisin Cookies",
+    "category": "cookies",
+    "price": 1050,
+    "description": "A delightful oatmeal raisin cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-05",
+    "name": "Red Velvet Cookies",
+    "category": "cookies",
+    "price": 1025,
+    "description": "A delightful red velvet cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-06",
+    "name": "Lotus Stuffed Cookies",
+    "category": "cookies",
+    "price": 1300,
+    "description": "A delightful lotus stuffed cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-07",
+    "name": "Almond Butter Cookies",
+    "category": "cookies",
+    "price": 1275,
+    "description": "A delightful almond butter cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-08",
+    "name": "Peanut Butter Cookies",
+    "category": "cookies",
+    "price": 1550,
+    "description": "A delightful peanut butter cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-09",
+    "name": "Triple Choco Cookies",
+    "category": "cookies",
+    "price": 1525,
+    "description": "A delightful triple choco cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-10",
+    "name": "Cranberry White Choc Cookies",
+    "category": "cookies",
+    "price": 1800,
+    "description": "A delightful cranberry white choc cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-11",
+    "name": "Pistachio Cookies",
+    "category": "cookies",
+    "price": 1775,
+    "description": "A delightful pistachio cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "cookies-12",
+    "name": "Caramel Crunch Cookies",
+    "category": "cookies",
+    "price": 2050,
+    "description": "A delightful caramel crunch cookies prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1499636136210-6f4ee915583e?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "biscuits-01",
+    "name": "Butter Shortbread Biscuits",
+    "category": "biscuits",
+    "price": 500,
+    "description": "Freshly prepared biscuits made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "biscuits-02",
+    "name": "Almond Crunch Biscuits",
+    "category": "biscuits",
+    "price": 650,
+    "description": "Freshly prepared biscuits made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "biscuits-03",
+    "name": "Coconut Crunch Biscuits",
+    "category": "biscuits",
+    "price": 625,
+    "description": "A delightful coconut crunch biscuits prepared with care for every special moment.",
+    "image": "https://images.unsplash.com/photo-1558961363-fa8fdf82db35?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "desserts-01",
+    "name": "Chocolate Mousse Cup",
+    "category": "desserts",
+    "price": 450,
+    "description": "Freshly prepared desserts made with carefully selected ingredients.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-02",
+    "name": "Classic Caramel Pudding",
+    "category": "desserts",
+    "price": 600,
+    "description": "Freshly prepared desserts made with carefully selected ingredients.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-03",
+    "name": "Lotus Biscoff Dessert Cup",
+    "category": "desserts",
+    "price": 575,
+    "description": "A delightful lotus biscoff dessert cup prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-04",
+    "name": "Strawberry Cheesecake Cup",
+    "category": "desserts",
+    "price": 850,
+    "description": "A delightful strawberry cheesecake cup prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-05",
+    "name": "Chocolate Fudge Jar",
+    "category": "desserts",
+    "price": 825,
+    "description": "A delightful chocolate fudge jar prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-06",
+    "name": "Mango Mousse Cup",
+    "category": "desserts",
+    "price": 1100,
+    "description": "A delightful mango mousse cup prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-07",
+    "name": "Pistachio Pudding",
+    "category": "desserts",
+    "price": 1075,
+    "description": "A delightful pistachio pudding prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-08",
+    "name": "Tiramisu Dessert Cup",
+    "category": "desserts",
+    "price": 1350,
+    "description": "A delightful tiramisu dessert cup prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "desserts-09",
+    "name": "Oreo Cream Dessert",
+    "category": "desserts",
+    "price": 1325,
+    "description": "A delightful oreo cream dessert prepared with care for every special moment.",
+    "image": "assets/images/products img/desserts/dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "table-desserts-01",
+    "name": "Mini Dessert Platter",
+    "category": "table-desserts",
+    "price": 2200,
+    "description": "Freshly prepared table desserts made with carefully selected ingredients.",
+    "image": "assets/images/products img/table desserts/table dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "table-desserts-02",
+    "name": "Chocolate Dessert Jar Set",
+    "category": "table-desserts",
+    "price": 2350,
+    "description": "Freshly prepared table desserts made with carefully selected ingredients.",
+    "image": "assets/images/products img/table desserts/table dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "table-desserts-03",
+    "name": "Celebration Dessert Table",
+    "category": "table-desserts",
+    "price": 2325,
+    "description": "A delightful celebration dessert table prepared with care for every special moment.",
+    "image": "assets/images/products img/table desserts/table dessert.webp",
+    "popular": false
+  },
+  {
+    "id": "value-packs-01",
+    "name": "Family Treat Box",
+    "category": "value-packs",
+    "price": 1800,
+    "description": "Freshly prepared value packs made with carefully selected ingredients.",
+    "image": "assets/images/products img/value packs/value pack.webp",
+    "popular": false
+  },
+  {
+    "id": "value-packs-02",
+    "name": "Sweet Celebration Pack",
+    "category": "value-packs",
+    "price": 1950,
+    "description": "Freshly prepared value packs made with carefully selected ingredients.",
+    "image": "assets/images/products img/value packs/value pack.webp",
+    "popular": false
+  },
+  {
+    "id": "hi-tea-01",
+    "name": "Classic Hi-Tea Box",
+    "category": "hi-tea",
+    "price": 1600,
+    "description": "Freshly prepared hi-tea made with carefully selected ingredients.",
+    "image": "assets/images/products img/Hi-Tea/hi tea.webp",
+    "popular": false
+  },
+  {
+    "id": "hi-tea-02",
+    "name": "Mini Tea-Time Selection",
+    "category": "hi-tea",
+    "price": 1750,
+    "description": "Freshly prepared hi-tea made with carefully selected ingredients.",
+    "image": "assets/images/products img/Hi-Tea/hi tea.webp",
+    "popular": false
+  },
+  {
+    "id": "hi-tea-03",
+    "name": "Afternoon Tea Box",
+    "category": "hi-tea",
+    "price": 1725,
+    "description": "A delightful afternoon tea box prepared with care for every special moment.",
+    "image": "assets/images/products img/Hi-Tea/hi tea.webp",
+    "popular": false
+  },
+  {
+    "id": "hi-tea-04",
+    "name": "Mini Sandwich & Tart Box",
+    "category": "hi-tea",
+    "price": 2000,
+    "description": "A delightful mini sandwich & tart box prepared with care for every special moment.",
+    "image": "assets/images/products img/Hi-Tea/hi tea.webp",
+    "popular": false
+  },
+  {
+    "id": "hi-tea-05",
+    "name": "Sweet and Savoury Tea Set",
+    "category": "hi-tea",
+    "price": 1975,
+    "description": "A delightful sweet and savoury tea set prepared with care for every special moment.",
+    "image": "assets/images/products img/Hi-Tea/hi tea.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-01",
+    "name": "Cheese Puff",
+    "category": "savouries",
+    "price": 280,
+    "description": "Freshly prepared savouries made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-02",
+    "name": "Chicken Cheese Roll",
+    "category": "savouries",
+    "price": 430,
+    "description": "Freshly prepared savouries made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-03",
+    "name": "Spinach & Feta Pinwheel",
+    "category": "savouries",
+    "price": 505,
+    "description": "Freshly prepared spinach & feta pinwheel, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-04",
+    "name": "Mini Chicken Quiche",
+    "category": "savouries",
+    "price": 280,
+    "description": "Freshly prepared mini chicken quiche, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-05",
+    "name": "Cheese Jalapeño Puffs",
+    "category": "savouries",
+    "price": 355,
+    "description": "Freshly prepared cheese jalapeño puffs, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-06",
+    "name": "Herb Mushroom Vol-au-Vent",
+    "category": "savouries",
+    "price": 430,
+    "description": "Freshly prepared herb mushroom vol-au-vent, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-07",
+    "name": "Chicken Sausage Roll",
+    "category": "savouries",
+    "price": 505,
+    "description": "Freshly prepared chicken sausage roll, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-08",
+    "name": "Potato Cheese Croquettes",
+    "category": "savouries",
+    "price": 280,
+    "description": "Freshly prepared potato cheese croquettes, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-09",
+    "name": "Zaatar Cheese Twists",
+    "category": "savouries",
+    "price": 355,
+    "description": "Freshly prepared zaatar cheese twists, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-10",
+    "name": "BBQ Chicken Parcels",
+    "category": "savouries",
+    "price": 430,
+    "description": "Freshly prepared bbq chicken parcels, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "savouries-11",
+    "name": "Vegetable Spring Rolls",
+    "category": "savouries",
+    "price": 505,
+    "description": "Freshly prepared vegetable spring rolls, made with carefully selected ingredients.",
+    "image": "assets/images/products img/savouries/savouries.webp",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-01",
+    "name": "Grilled Chicken Sandwich",
+    "category": "sandwiches",
+    "price": 650,
+    "description": "Freshly prepared sandwiches made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-02",
+    "name": "Creamy Club Sandwich",
+    "category": "sandwiches",
+    "price": 800,
+    "description": "Freshly prepared sandwiches made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-03",
+    "name": "Roast Chicken & Pesto Sandwich",
+    "category": "sandwiches",
+    "price": 875,
+    "description": "Freshly prepared roast chicken & pesto sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-04",
+    "name": "Smoked Cheese Sandwich",
+    "category": "sandwiches",
+    "price": 650,
+    "description": "Freshly prepared smoked cheese sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-05",
+    "name": "Tuna Melt Sandwich",
+    "category": "sandwiches",
+    "price": 725,
+    "description": "Freshly prepared tuna melt sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-06",
+    "name": "Egg Mayo Sandwich",
+    "category": "sandwiches",
+    "price": 800,
+    "description": "Freshly prepared egg mayo sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-07",
+    "name": "Grilled Vegetable Panini",
+    "category": "sandwiches",
+    "price": 875,
+    "description": "Freshly prepared grilled vegetable panini, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-08",
+    "name": "Peri Peri Chicken Sandwich",
+    "category": "sandwiches",
+    "price": 650,
+    "description": "Freshly prepared peri peri chicken sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-09",
+    "name": "Turkey & Cheese Sandwich",
+    "category": "sandwiches",
+    "price": 725,
+    "description": "Freshly prepared turkey & cheese sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "sandwiches-10",
+    "name": "Caprese Sandwich",
+    "category": "sandwiches",
+    "price": 800,
+    "description": "Freshly prepared caprese sandwich, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1528735602780-2552fd46c7af?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-01",
+    "name": "Rosemary Focaccia",
+    "category": "focaccia",
+    "price": 750,
+    "description": "Freshly prepared focaccia & pizza made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-02",
+    "name": "Classic Margherita Pizza",
+    "category": "focaccia",
+    "price": 900,
+    "description": "Freshly prepared focaccia & pizza made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-03",
+    "name": "Roasted Garlic Focaccia",
+    "category": "focaccia",
+    "price": 975,
+    "description": "Freshly prepared roasted garlic focaccia, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-04",
+    "name": "Sun-Dried Tomato Focaccia",
+    "category": "focaccia",
+    "price": 750,
+    "description": "Freshly prepared sun-dried tomato focaccia, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-05",
+    "name": "Olive & Thyme Focaccia",
+    "category": "focaccia",
+    "price": 825,
+    "description": "Freshly prepared olive & thyme focaccia, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-06",
+    "name": "Four Cheese Pizza",
+    "category": "focaccia",
+    "price": 900,
+    "description": "Freshly prepared four cheese pizza, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-07",
+    "name": "Garden Veggie Pizza",
+    "category": "focaccia",
+    "price": 975,
+    "description": "Freshly prepared garden veggie pizza, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-08",
+    "name": "BBQ Chicken Pizza",
+    "category": "focaccia",
+    "price": 750,
+    "description": "Freshly prepared bbq chicken pizza, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "focaccia-09",
+    "name": "Pepperoni Pizza",
+    "category": "focaccia",
+    "price": 825,
+    "description": "Freshly prepared pepperoni pizza, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1579751626657-72bc17010498?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "patties-01",
+    "name": "Chicken Patties",
+    "category": "patties",
+    "price": 220,
+    "description": "Freshly prepared patties made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-02",
+    "name": "Vegetable Puff Patties",
+    "category": "patties",
+    "price": 370,
+    "description": "Freshly prepared patties made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-03",
+    "name": "Beef Puff Patties",
+    "category": "patties",
+    "price": 445,
+    "description": "Freshly prepared beef puff patties, made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-04",
+    "name": "Mushroom Cheese Patties",
+    "category": "patties",
+    "price": 220,
+    "description": "Freshly prepared mushroom cheese patties, made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-05",
+    "name": "Spicy Chicken Patties",
+    "category": "patties",
+    "price": 295,
+    "description": "Freshly prepared spicy chicken patties, made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-06",
+    "name": "Spinach Feta Patties",
+    "category": "patties",
+    "price": 370,
+    "description": "Freshly prepared spinach feta patties, made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-07",
+    "name": "BBQ Chicken Patties",
+    "category": "patties",
+    "price": 445,
+    "description": "Freshly prepared bbq chicken patties, made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "patties-08",
+    "name": "Creamy Corn Patties",
+    "category": "patties",
+    "price": 220,
+    "description": "Freshly prepared creamy corn patties, made with carefully selected ingredients.",
+    "image": "assets/images/products img/patties/patties.webp",
+    "popular": false
+  },
+  {
+    "id": "samosas-01",
+    "name": "Classic Chicken Samosas",
+    "category": "samosas",
+    "price": 180,
+    "description": "Freshly prepared samosas made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "samosas-02",
+    "name": "Crispy Vegetable Samosas",
+    "category": "samosas",
+    "price": 330,
+    "description": "Freshly prepared samosas made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "samosas-03",
+    "name": "Beef Keema Samosas",
+    "category": "samosas",
+    "price": 405,
+    "description": "Freshly prepared beef keema samosas, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "samosas-04",
+    "name": "Cheese Corn Samosas",
+    "category": "samosas",
+    "price": 180,
+    "description": "Freshly prepared cheese corn samosas, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "samosas-05",
+    "name": "Chicken Vegetable Samosas",
+    "category": "samosas",
+    "price": 255,
+    "description": "Freshly prepared chicken vegetable samosas, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1601050690117-94f5f6fa8bd7?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "breads-01",
+    "name": "Country Sourdough Loaf",
+    "category": "breads",
+    "price": 650,
+    "description": "Freshly prepared artisan breads made with carefully selected ingredients.",
+    "image": "assets/images/products img/artisan breads/artisan bread.webp",
+    "popular": false
+  },
+  {
+    "id": "breads-02",
+    "name": "Garlic Herb Bread",
+    "category": "breads",
+    "price": 800,
+    "description": "Freshly prepared artisan breads made with carefully selected ingredients.",
+    "image": "assets/images/products img/artisan breads/artisan bread.webp",
+    "popular": false
+  },
+  {
+    "id": "breads-03",
+    "name": "Multigrain Artisan Loaf",
+    "category": "breads",
+    "price": 875,
+    "description": "Freshly prepared multigrain artisan loaf, made with carefully selected ingredients.",
+    "image": "assets/images/products img/artisan breads/artisan bread.webp",
+    "popular": false
+  },
+  {
+    "id": "breads-04",
+    "name": "Olive Rosemary Sourdough",
+    "category": "breads",
+    "price": 650,
+    "description": "Freshly prepared olive rosemary sourdough, made with carefully selected ingredients.",
+    "image": "assets/images/products img/artisan breads/artisan bread.webp",
+    "popular": false
+  },
+  {
+    "id": "buns-01",
+    "name": "Soft Milk Buns",
+    "category": "buns",
+    "price": 300,
+    "description": "Freshly prepared buns & rolls made with carefully selected ingredients.",
+    "image": "assets/images/products img/buns & rolls/buns and rolls.webp",
+    "popular": false
+  },
+  {
+    "id": "buns-02",
+    "name": "Sesame Dinner Rolls",
+    "category": "buns",
+    "price": 450,
+    "description": "Freshly prepared buns & rolls made with carefully selected ingredients.",
+    "image": "assets/images/products img/buns & rolls/buns and rolls.webp",
+    "popular": false
+  },
+  {
+    "id": "buns-03",
+    "name": "Brioche Burger Buns",
+    "category": "buns",
+    "price": 525,
+    "description": "Freshly prepared brioche burger buns, made with carefully selected ingredients.",
+    "image": "assets/images/products img/buns & rolls/buns and rolls.webp",
+    "popular": false
+  },
+  {
+    "id": "buns-04",
+    "name": "Potato Slider Buns",
+    "category": "buns",
+    "price": 300,
+    "description": "Freshly prepared potato slider buns, made with carefully selected ingredients.",
+    "image": "assets/images/products img/buns & rolls/buns and rolls.webp",
+    "popular": false
+  },
+  {
+    "id": "buns-05",
+    "name": "Whole Wheat Dinner Rolls",
+    "category": "buns",
+    "price": 375,
+    "description": "Freshly prepared whole wheat dinner rolls, made with carefully selected ingredients.",
+    "image": "assets/images/products img/buns & rolls/buns and rolls.webp",
+    "popular": false
+  },
+  {
+    "id": "buns-06",
+    "name": "Garlic Butter Rolls",
+    "category": "buns",
+    "price": 450,
+    "description": "Freshly prepared garlic butter rolls, made with carefully selected ingredients.",
+    "image": "assets/images/products img/buns & rolls/buns and rolls.webp",
+    "popular": false
+  },
+  {
+    "id": "croissants-01",
+    "name": "Butter Croissant",
+    "category": "croissants",
+    "price": 420,
+    "description": "Freshly prepared croissants made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": true
+  },
+  {
+    "id": "croissants-02",
+    "name": "Chocolate Croissant",
+    "category": "croissants",
+    "price": 570,
+    "description": "Freshly prepared croissants made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "croissants-03",
+    "name": "Almond Croissant",
+    "category": "croissants",
+    "price": 645,
+    "description": "Freshly prepared almond croissant, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "croissants-04",
+    "name": "Raspberry Danish Croissant",
+    "category": "croissants",
+    "price": 420,
+    "description": "Freshly prepared raspberry danish croissant, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "croissants-05",
+    "name": "Butter Cheese Croissant",
+    "category": "croissants",
+    "price": 495,
+    "description": "Freshly prepared butter cheese croissant, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "croissants-06",
+    "name": "Pistachio Croissant",
+    "category": "croissants",
+    "price": 570,
+    "description": "Freshly prepared pistachio croissant, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "croissants-07",
+    "name": "Vanilla Custard Croissant",
+    "category": "croissants",
+    "price": 645,
+    "description": "Freshly prepared vanilla custard croissant, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1555507036-ab1f4038808a?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "rusk-01",
+    "name": "Classic Elaichi Rusk",
+    "category": "rusk",
+    "price": 550,
+    "description": "Freshly prepared rusk & toast made with carefully selected ingredients.",
+    "image": "assets/images/products img/rusk & toast/rusk and toast.webp",
+    "popular": false
+  },
+  {
+    "id": "rusk-02",
+    "name": "Almond Toast",
+    "category": "rusk",
+    "price": 700,
+    "description": "Freshly prepared rusk & toast made with carefully selected ingredients.",
+    "image": "assets/images/products img/rusk & toast/rusk and toast.webp",
+    "popular": false
+  },
+  {
+    "id": "rusk-03",
+    "name": "Cinnamon Sugar Toast",
+    "category": "rusk",
+    "price": 775,
+    "description": "Freshly prepared cinnamon sugar toast, made with carefully selected ingredients.",
+    "image": "assets/images/products img/rusk & toast/rusk and toast.webp",
+    "popular": false
+  },
+  {
+    "id": "beverages-01",
+    "name": "Iced Chocolate",
+    "category": "beverages",
+    "price": 450,
+    "description": "Freshly prepared beverages made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-02",
+    "name": "Classic Cold Coffee",
+    "category": "beverages",
+    "price": 600,
+    "description": "Freshly prepared beverages made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-03",
+    "name": "Strawberry Milkshake",
+    "category": "beverages",
+    "price": 675,
+    "description": "Freshly prepared strawberry milkshake, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-04",
+    "name": "Mango Smoothie",
+    "category": "beverages",
+    "price": 450,
+    "description": "Freshly prepared mango smoothie, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-05",
+    "name": "Iced Caramel Latte",
+    "category": "beverages",
+    "price": 525,
+    "description": "Freshly prepared iced caramel latte, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-06",
+    "name": "Fresh Lemon Mint",
+    "category": "beverages",
+    "price": 600,
+    "description": "Freshly prepared fresh lemon mint, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-07",
+    "name": "Vanilla Frappe",
+    "category": "beverages",
+    "price": 675,
+    "description": "Freshly prepared vanilla frappe, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-08",
+    "name": "Peach Iced Tea",
+    "category": "beverages",
+    "price": 450,
+    "description": "Freshly prepared peach iced tea, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "beverages-09",
+    "name": "Hot Cappuccino",
+    "category": "beverages",
+    "price": 525,
+    "description": "Freshly prepared hot cappuccino, made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1498804103079-a6351b050096?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "gifting-01",
+    "name": "Velvet Gift Hamper",
+    "category": "gifting",
+    "price": 2500,
+    "description": "Freshly prepared gifting made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  },
+  {
+    "id": "gifting-02",
+    "name": "Celebration Sweet Box",
+    "category": "gifting",
+    "price": 2650,
+    "description": "Freshly prepared gifting made with carefully selected ingredients.",
+    "image": "https://images.unsplash.com/photo-1549465220-1a8b9238cd48?auto=format&fit=crop&w=1600&q=85",
+    "popular": false
+  }
+]

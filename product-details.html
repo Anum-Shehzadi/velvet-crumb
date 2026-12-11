@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#171311">
+  <meta name="description" content="Discover the details of a freshly crafted Velvet Crumb favourite.">
+  <title>Product Details | Velvet Crumb</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/tokens.css">
+  <link rel="stylesheet" href="css/style.css"><link rel="stylesheet" href="css/components.css">
+  <link rel="stylesheet" href="css/custom-overrides.css">
+  <link rel="stylesheet" href="css/responsive.css">
+  <script type="module" src="js/main.js"></script>
+</head>
+<body class="product-page">
+  <div id="site-header"></div>
+  <main class="product-detail-page is-loading" data-product-details>
+    <div class="product-detail-breadcrumb section-wrap"><a href="index.html">Home</a><span>/</span><a href="index.html#popular-items">Our menu</a><span>/</span><span data-detail-breadcrumb>Product</span></div>
+    <section class="product-detail-layout section-wrap">
+      <div class="product-detail-image-wrap is-skeleton"><img data-detail-image src="" alt="" class="product-detail-image"></div>
+      <div class="product-detail-info">
+        <p class="eyebrow">FRESHLY CRAFTED AT VELVET CRUMB</p>
+        <p class="product-detail-category" data-detail-category>Our bakery collection</p>
+        <h1 data-detail-name>Loading your treat...</h1>
+        <p class="product-detail-price" data-detail-price></p>
+        <div class="product-detail-divider"></div>
+        <p class="product-detail-description" data-detail-description></p>
+        <p class="product-detail-note">Prepared with care and made to bring a little sweetness to your day.</p>
+        <a class="button button--gold product-detail-back" href="index.html#popular-items">Back to menu <span aria-hidden="true">→</span></a>
+      </div>
+    </section>
+    <section class="product-detail-footer-note section-wrap"><span>✦</span> Little moments. Beautifully baked.</section>
+  </main>
+  <footer class="site-footer">
+    <a class="brand brand--footer" href="index.html"><span class="brand__mark">V</span><span class="brand__name">VELVET <b>CRUMB</b><small>THE ART OF INDULGENCE</small></span></a>
+    <p>Little moments. Beautifully baked.</p><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About</a><a href="contact.html">Contact</a></div>
+    <small>© <span id="year"></span> Velvet Crumb. All rights reserved.</small>
+  </footer>
+  <div id="modal-root"></div><div id="toast-region" aria-live="polite"></div>
+</body>
+</html>

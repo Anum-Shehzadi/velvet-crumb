@@ -1,0 +1,127 @@
+/* ==========================================================
+   VELVET CRUMB — Global design tokens
+   Edit shared values here instead of repeating them in page CSS.
+   The dark palette is the default; the light palette is activated
+   by setting data-theme="light" on the root HTML element.
+   ========================================================== */
+
+:root {
+  /* Brand and theme colors (default: dark) */
+  --bg-primary: #171311;
+  --bg-secondary: #211a17;
+  --bg-card: #26201c;
+  --color-primary: #c7a34b;
+  --color-secondary: #e8c66c;
+  --color-accent: #b87550;
+  --text-primary: #f4eee6;
+  --text-secondary: #b7a99a;
+  --border-color: #3b3029;
+
+  /* Shared footer colors: identical semantic colors on every page. */
+  --footer-bg: #211814;
+  --footer-text: #c4b2a4;
+  --footer-muted: #a99586;
+  --footer-heading: #fff5e9;
+  --footer-link: #c4b2a4;
+  --footer-accent: #e4b98b;
+  --footer-border: rgba(228, 185, 139, 0.2);
+  --success-color: #6EAD83;
+  --danger-color: #D66B70;
+  color-scheme: dark;
+
+  /* Typography */
+  --font-display: "Playfair Display", Georgia, serif;
+  --font-body: "DM Sans", Arial, sans-serif;
+
+  /* Layout and motion */
+  --page-width: 1240px;
+  --transition: all 0.35s ease;
+  --transition-fast: 0.2s ease;
+
+  /* Spacing scale */
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 12px;
+  --space-4: 16px;
+  --space-5: 24px;
+  --space-6: 32px;
+  --space-7: 48px;
+  --space-8: 64px;
+
+  /* Shape and elevation */
+  --radius-sm: 6px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-pill: 999px;
+  --shadow-card: 0 5px 18px rgba(0, 0, 0, 0.12);
+  --shadow-floating: 0 12px 30px rgba(0, 0, 0, 0.24);
+
+  /* Loading skeleton colors (shimmer base and moving highlight) */
+  --skeleton-base: #3a2e25;
+  --skeleton-glow: rgba(255, 236, 210, 0.16);
+
+  /* Shared palette aliases for intentional fixed-color details */
+  --palette-171311: #171311;
+  --palette-211a17: #211a17;
+  --palette-26201c: #26201c;
+  --palette-2b211b: #2b211b;
+  --palette-3b3029: #3b3029;
+  --palette-49352d: #49352d;
+  --palette-49363c: #49363c;
+  --palette-51402f: #51402f;
+  --palette-54283a: #54283a;
+  --palette-634b3e: #634b3e;
+  --palette-71384f: #71384f;
+  --palette-806e64: #806e64;
+  --palette-8b5368: #8b5368;
+  --palette-986443: #986443;
+  --palette-9b8c83: #9b8c83;
+  --palette-a66c4d: #a66c4d;
+  --palette-a99a8d: #a99a8d;
+  --palette-b7a99a: #b7a99a;
+  --palette-b87550: #b87550;
+  --palette-b87953: #b87953;
+  --palette-c7a34b: #c7a34b;
+  --palette-c98e7b: #c98e7b;
+  --palette-ddc7b5: #ddc7b5;
+  --palette-e4b98b: #e4b98b;
+  --palette-e5d5c8: #e5d5c8;
+  --palette-e8c66c: #e8c66c;
+  --palette-eadbd0: #eadbd0;
+  --palette-f0d58a: #f0d58a;
+  --palette-f1e5da: #f1e5da;
+  --palette-f3e9df: #f3e9df;
+  --palette-f4eee6: #f4eee6;
+  --palette-f7eee6: #f7eee6;
+  --palette-f8eee6: #f8eee6;
+  --palette-fbf7f2: #fbf7f2;
+  --palette-fff: #fff;
+  --palette-fff8ed: #fff8ed;
+  --palette-fffaf5: #fffaf5;
+  --palette-fffdf9: #fffdf9;
+}
+
+/* Light theme: override semantic tokens in one place. */
+:root[data-theme="light"] {
+  --bg-primary: #fbf7f2;
+  --bg-secondary: #f3e9df;
+  --bg-card: #fffdf9;
+  --color-primary: #b87953;
+  --color-secondary: #a96f4d;
+  --color-accent: #c98e7b;
+  --text-primary: #49352d;
+  --text-secondary: #806e64;
+  --border-color: #e5d5c8;
+
+  /* Light-theme footer palette, shared by all pages. */
+  --footer-bg: #f1e5da;
+  --footer-text: #806e64;
+  --footer-muted: #806e64;
+  --footer-heading: #49352d;
+  --footer-link: #705344;
+  --footer-accent: #986443;
+  --footer-border: #e5d5c8;
+  --skeleton-base: #eadccf;
+  --skeleton-glow: rgba(255, 255, 255, 0.85);
+  color-scheme: light;
+}

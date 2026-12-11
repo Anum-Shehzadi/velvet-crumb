@@ -1,0 +1,322 @@
+
+/* ==========================================================
+   VELVET CRUMB — final UI refinements
+   This file contains focused overrides so the original styles
+   stay easy to compare and understand.
+   ========================================================== */
+
+html { scroll-padding-top: 105px; }
+body { background: var(--bg-primary); color: var(--text-primary); }
+
+/* Reduce the unused gap beneath each category/product collection. */
+.catalog-category { padding-block: 25px 30px; }
+.catalog-products { margin-bottom: 0; padding-bottom: 0; }
+.catalog-category__layout { gap: 15px; }
+.product-grid { row-gap: 13px; }
+.product-card { margin-bottom: 0; }
+
+/* A little more room for the new theme control in the header. */
+.header-actions { gap: 12px; }
+.theme-toggle { border-color: rgba(232,198,108,.25); color: var(--color-secondary); }
+.theme-toggle__icon { font-size: 1.3rem; line-height: 1; }
+
+/* Floating shortcuts: hidden until the page has been scrolled. */
+.floating-shortcuts {
+  position: fixed;
+  z-index: 1600;
+  left: 18px;
+  bottom: 22px;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  opacity: 0;
+  visibility: hidden;
+  transform: translateY(12px);
+  transition: opacity .25s ease, transform .25s ease, visibility .25s ease;
+}
+body.has-scrolled .floating-shortcuts {
+  opacity: 1;
+  visibility: visible;
+  transform: translateY(0);
+}
+.floating-shortcut {
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border: 1px solid rgba(232,198,108,.45);
+  border-radius: 50%;
+  background: #241c17;
+  color: var(--palette-f0d58a);
+  box-shadow: 0 8px 24px rgba(0,0,0,.3);
+  font-size: 1.85rem;
+  transition: transform .2s ease, background .2s ease;
+}
+.floating-shortcut:hover { transform: translateY(-3px); background: #3a2b1d; }
+
+/* One single, clickable pill: item count, View Cart and total share one surface. */
+.quick-cart-bar {
+  position: fixed;
+  z-index: 1600; /* Above sticky category navigation and drawers' page layer. */
+  left: 50%;
+  bottom: 18px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  min-height: 52px;
+  min-width: 310px;
+  padding: 0 22px;
+  border: 1px solid rgba(232,198,108,.55);
+  border-radius: 999px;
+  background: #241c17;
+  color: #f8f1e7;
+  box-shadow: 0 12px 36px rgba(0,0,0,.42);
+  transform: translateX(-50%);
+  cursor: pointer;
+  font: inherit;
+  white-space: nowrap;
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.quick-cart-bar[hidden] { display: none; }
+.quick-cart-bar:hover { transform: translate(-50%, -3px); box-shadow: 0 15px 38px rgba(0,0,0,.48); }
+.quick-cart-bar__count { font-size: .78rem; font-weight: 700; }
+.quick-cart-bar__view { color: var(--palette-e8c66c); font-size: .8rem; font-weight: 800; }
+.quick-cart-bar__total { color: var(--palette-fff); font-size: .82rem; }
+
+/* WhatsApp stays on the right, aligned with the quick cart bar. */
+.floating-whatsapp {
+  position: fixed;
+  z-index: 1600;
+  right: 19px;
+  bottom: 18px;
+  display: grid;
+  place-items: center;
+  width: 52px;
+  height: 52px;
+  border: 1px solid rgba(255,255,255,.22);
+  border-radius: 50%;
+  background: #20b967;
+  color: var(--palette-fff);
+  box-shadow: 0 9px 26px rgba(0,0,0,.35);
+  transition: transform .2s ease, box-shadow .2s ease;
+}
+.floating-whatsapp:hover { transform: translateY(-3px); box-shadow: 0 13px 30px rgba(0,0,0,.4); }
+.floating-whatsapp svg { width: 27px; height: 27px; fill: currentColor; }
+
+/* Keep the search shortcut from covering the sticky category bar. */
+.category-nav { scroll-margin-top: 12px; }
+
+/* Keyboard focus rings: handled once by the global :focus-visible rule at the top of style.css. */
+
+
+:root[data-theme="light"] body { background: var(--bg-primary); color: var(--text-primary); }
+:root[data-theme="light"] .site-header {
+  background: var(--palette-fffaf5) !important;
+  color: var(--palette-49352d);
+  border-color: var(--palette-e5d5c8) !important;
+  box-shadow: 0 7px 24px rgba(93,62,44,.09) !important;
+}
+:root[data-theme="light"] .header-contact__item,
+:root[data-theme="light"] .icon-button {
+  background: var(--palette-f7eee6) !important;
+  color: var(--palette-634b3e) !important;
+  border-color: var(--palette-e5d5c8) !important;
+}
+:root[data-theme="light"] .header-contact a { color: var(--palette-49352d); }
+:root[data-theme="light"] .brand__name { color: var(--palette-49352d); }
+:root[data-theme="light"] .category-nav { background: rgba(251,247,242,.96); border-color: var(--palette-e5d5c8); }
+:root[data-theme="light"] .category-chip { color: var(--palette-806e64); }
+:root[data-theme="light"] .category-chip.is-active { color: var(--palette-986443); border-color: var(--palette-b87953); }
+:root[data-theme="light"] .category-chip__icon { background: #f2e5d9; border-color: var(--palette-ddc7b5); box-shadow: 0 4px 14px rgba(93,62,44,.08); }
+:root[data-theme="light"] .category-search { background: var(--palette-fffdf9); border-color: var(--palette-e5d5c8); color: var(--palette-986443); }
+:root[data-theme="light"] .category-search input { color: var(--palette-49352d); }
+:root[data-theme="light"] .category-scroll-arrow { background: var(--palette-f7eee6); color: var(--palette-986443); border-color: var(--palette-ddc7b5); }
+:root[data-theme="light"] .product-card { background: var(--palette-fffdf9); color: var(--palette-49352d); border-color: var(--palette-e5d5c8); box-shadow: 0 5px 18px rgba(93,62,44,.07); }
+:root[data-theme="light"] .product-card h3 { color: var(--palette-49352d); }
+:root[data-theme="light"] .product-card p { color: var(--palette-806e64); }
+:root[data-theme="light"] .feature-strip { background: var(--palette-f3e9df); border-color: var(--palette-e5d5c8); }
+:root[data-theme="light"] .drawer,
+:root[data-theme="light"] .modal-card { background: var(--palette-fffaf5); color: var(--palette-49352d); border-color: var(--palette-e5d5c8); }
+:root[data-theme="light"] .drawer__links a,
+:root[data-theme="light"] .drawer__head h2,
+:root[data-theme="light"] .cart-empty h3,
+:root[data-theme="light"] .drawer-summary strong { color: var(--palette-49352d); }
+:root[data-theme="light"] .choice-card,
+:root[data-theme="light"] .branch-note,
+:root[data-theme="light"] .form-field input,
+:root[data-theme="light"] .form-field select { background: var(--palette-f7eee6); color: var(--palette-49352d); border-color: var(--palette-e5d5c8); }
+:root[data-theme="light"] .quick-cart-bar { background: rgba(255,250,245,.97); color: var(--palette-49352d); border-color: var(--palette-ddc7b5); box-shadow: 0 12px 30px rgba(93,62,44,.16); }
+:root[data-theme="light"] .quick-cart-bar__details span { color: var(--palette-986443); }
+:root[data-theme="light"] .floating-shortcut { background: var(--palette-fffaf5); color: var(--palette-986443); border-color: var(--palette-ddc7b5); box-shadow: 0 8px 24px rgba(93,62,44,.16); }
+
+
+
+
+/* Improve hero carousel text contrast when the optional light theme is active. */
+:root[data-theme="light"] .hero-carousel__slide,
+:root[data-theme="light"] .hero-slide { color: var(--palette-fff8ed); }
+:root[data-theme="light"] .hero-carousel__slide::before,
+:root[data-theme="light"] .hero-slide::before { background: linear-gradient(90deg, rgba(35,22,18,.76), rgba(35,22,18,.28) 65%, rgba(35,22,18,.08)); }
+:root[data-theme="light"] .hero-carousel h1,
+:root[data-theme="light"] .hero-carousel h2,
+:root[data-theme="light"] .hero-carousel p,
+:root[data-theme="light"] .hero-carousel .hero-title,
+:root[data-theme="light"] .hero-carousel .hero-description { color: var(--palette-fff8ed) !important; text-shadow: 0 2px 12px rgba(0,0,0,.45); }
+:root[data-theme="light"] .hero-carousel .button { color: #2b1c16; } 
+
+
+
+/* The actual carousel shade layer is darkened slightly in light mode so ivory copy remains readable. */
+:root[data-theme="light"] .hero-slide__shade {
+  background: linear-gradient(90deg, rgba(34,22,17,.82) 0%, rgba(34,22,17,.55) 52%, rgba(34,22,17,.16) 100%) !important;
+}
+:root[data-theme="light"] .hero-slide__content .eyebrow,
+:root[data-theme="light"] .hero-slide__content h1,
+:root[data-theme="light"] .hero-slide__content .hero-slide__description {
+  color: var(--palette-fff8ed) !important;
+  text-shadow: 0 2px 12px rgba(0,0,0,.45);
+}
+:root[data-theme="light"] .hero-slide__content h1 em { color: #f3d58b !important; }
+:root[data-theme="light"] .quick-cart-bar { background:var(--palette-fffaf5); color:var(--palette-49352d); border-color:var(--palette-ddc7b5); }
+:root[data-theme="light"] .quick-cart-bar__view { color:var(--palette-986443); }
+:root[data-theme="light"] .quick-cart-bar__total { color:var(--palette-49352d); }
+
+
+/* Mobile floating controls match the WhatsApp button's touch target. */
+
+
+
+
+/* ==========================================================
+   Latest polish — light theme footer, About/Contact surfaces,
+   and bakery-focused contact details.
+   ========================================================== */
+.about-page .page-content,
+.contact-page .page-content {
+  width: min(980px, calc(100% - 40px));
+  margin: 42px auto 64px;
+  padding: clamp(26px, 5vw, 52px);
+  background: var(--palette-f3e9df);
+  color: var(--palette-49352d);
+  border: 1px solid var(--palette-e5d5c8);
+  box-shadow: 0 14px 38px rgba(50, 30, 20, .10);
+}
+.about-page .page-content h2,
+.contact-page .page-content h2,
+.about-page .page-content h3,
+.contact-page .page-content h3 { color: var(--palette-49352d); }
+.about-page .page-content p,
+.contact-page .page-content p { color: #715b4e; line-height: 1.8; }
+.about-page .page-content .text-link,
+.contact-page .page-content .text-link { color: var(--palette-986443); font-weight: 700; }
+
+/* Replace the suggested address with the bakery's active inbox before launch. */
+.contact-email-card { margin-top: 28px; padding: clamp(22px, 4vw, 34px); background: var(--palette-fffaf5); border: 1px solid var(--palette-e5d5c8); }
+.contact-email-card__eyebrow { color: #a47755; font-size: .68rem; font-weight: 800; letter-spacing: .16em; }
+.contact-email-card h3 { margin: 10px 0; color: var(--palette-49352d); font: 600 clamp(1.45rem, 3vw, 2rem)/1.2 var(--font-display); }
+.contact-email-card p { margin: 0 0 16px; color: #715b4e; }
+.contact-email-link { display: inline-flex; align-items: center; gap: 10px; color: var(--palette-986443); font-weight: 800; text-decoration: none; overflow-wrap: anywhere; }
+.contact-email-link:hover { color: #75482f; }
+
+/* Footer colors are intentionally not overridden here; tokens.css owns the shared palette. */
+
+
+/* ==========================================================
+   About + Contact: use the same visual system as Feedback.
+   These rules intentionally change presentation only; page copy
+   and contact details stay in their HTML files.
+   ========================================================== */
+
+/* The shared hero uses theme variables, so it follows the theme switch. */
+.about-page .page-hero,
+.contact-page .page-hero {
+  padding: 86px 24px 58px;
+  text-align: center;
+  color: var(--text-primary);
+  background:
+    radial-gradient(ellipse at 50% 100%, rgba(192, 132, 87, .18), transparent 58%),
+    var(--bg-secondary);
+  border-bottom: 1px solid var(--border-color);
+}
+
+.about-page .page-hero h1,
+.contact-page .page-hero h1 {
+  max-width: 900px;
+  margin: 12px auto 0;
+  color: var(--text-primary);
+  font: 600 clamp(2.6rem, 6vw, 4.8rem)/1.05 var(--font-display);
+  letter-spacing: -.025em;
+}
+
+/* The content panel now mirrors Feedback's form panel in both themes. */
+.about-page .page-content,
+.contact-page .page-content {
+  width: min(850px, calc(100% - 40px));
+  margin: 48px auto;
+  padding: clamp(22px, 5vw, 48px);
+  color: var(--text-primary);
+  background: var(--bg-secondary);
+  border: 1px solid var(--border-color);
+  box-shadow: 0 18px 50px rgba(0, 0, 0, .18);
+}
+
+.about-page .page-content h2,
+.contact-page .page-content h2,
+.about-page .page-content h3,
+.contact-page .page-content h3 {
+  color: var(--text-primary);
+}
+
+.about-page .page-content p,
+.contact-page .page-content p {
+  color: var(--text-secondary);
+  line-height: 1.8;
+}
+
+.about-page .page-content .text-link,
+.contact-page .page-content .text-link {
+  color: var(--color-secondary);
+  font-weight: 700;
+}
+
+/* Nested contact card follows the active theme instead of staying cream. */
+.contact-page .contact-email-card {
+  margin-top: 28px;
+  padding: clamp(22px, 4vw, 34px);
+  color: var(--text-primary);
+  background: var(--bg-card);
+  border: 1px solid var(--border-color);
+}
+
+.contact-page .contact-email-card h3 { color: var(--text-primary); }
+.contact-page .contact-email-card p { color: var(--text-secondary); }
+.contact-page .contact-email-card__eyebrow { color: var(--color-secondary); }
+.contact-page .contact-email-link { color: var(--color-secondary); }
+
+/* Keep the Feedback-style layout comfortable on smaller screens. */
+
+
+/* The promotional logo sits in the top-right on a light badge.
+   This gives the wordmark a dark, readable color even in dark mode. */
+.promo-card__content > .brand {
+  align-self: flex-end;
+  gap: 9px;
+  margin: 0 0 34px;
+  padding: 9px 12px;
+  border: 1px solid var(--palette-e5d5c8);
+  border-radius: 10px;
+  background: var(--palette-fffaf5);
+  color: var(--palette-49352d);
+}
+
+.promo-card__content > .brand .brand__mark {
+  border-color: var(--palette-986443);
+  color: var(--palette-49352d);
+}
+
+.promo-card__content > .brand .brand__name,
+.promo-card__content > .brand .brand__name b,
+.promo-card__content > .brand .brand__name small {
+  color: var(--palette-49352d);
+}
